@@ -12,8 +12,7 @@
 * Press the `Save Changes` button.
 
 # Laravel
-> **Warning** <br>
-> You must use this package in a fresh Laravel application otherwise unexpected behavior may occur.
+> ⚠️ You must use this package in a fresh Laravel application otherwise unexpected behavior may occur.
 ## Install Larascord
 ```shell
 composer require jakyeru/larascord
