@@ -14,4 +14,6 @@ _You shouldn't need these commands as the configuration is automatically publish
 
 # Publishing Migrations
 You can publish Larascord's migrations using the following command:
+```shell
 php artisan vendor:publish --provider="Jakyeru\Larascord\LarascordServiceProvider" --tag="migrations"
+```
