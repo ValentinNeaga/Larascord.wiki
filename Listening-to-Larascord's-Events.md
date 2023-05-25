@@ -1,3 +1,10 @@
+<hr>
+
+# ⚠️ Events were deprecated after version [4.1.3](https://github.com/JakyeRU/Larascord/releases/tag/v4.1.3) ⚠️
+## Events were deprecated after version 4.1.3 in favour of [Model Observers](https://laravel.com/docs/master/eloquent#observers).
+
+<hr>
+
 # Event Location
 Larascord's events are created in `App\Events` during installation.
 
